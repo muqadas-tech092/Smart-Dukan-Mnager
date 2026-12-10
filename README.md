@@ -27,13 +27,13 @@ git init
 git add .
 git commit -m "Smart Dukaan Manager"
 git branch -M main
-git remote add origin https://github.com/<your-user>/dukaan-app.git
+git remote add origin https://github.com/muqadas-tech092/Smart-Dukan-Mnager.git
 git push -u origin main
 ```
 
 3. On GitHub open **Settings > Pages**, choose **Deploy from a branch**, branch `main`,
    folder `/ (root)`, and save.
-4. After a minute the app is live at `https://<your-user>.github.io/dukaan-app/`.
+4. After a minute the app is live at `https://muqadas-tech092.github.io/Smart-Dukan-Mnager/`.
 
 Every later change is just `git add . && git commit -m "update" && git push`. Bump
 `CACHE_VERSION` in `sw.js` and `version` in `config.js` with each release so installed
